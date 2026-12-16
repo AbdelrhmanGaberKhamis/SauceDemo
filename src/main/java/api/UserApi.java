@@ -15,7 +15,7 @@ public class UserApi {
     public UserApi() {
 
         int userId = new Random().nextInt(10) + 1;
-
+        System.out.println("Checkout user id: " + userId);
         JsonPath user = RestAssured.get(URL + userId).jsonPath();
         firstName = user.getString("name").split(" ", 2)[0];
         lastName = user.getString("name").split(" ", 2)[1];

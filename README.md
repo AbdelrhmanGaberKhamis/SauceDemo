@@ -99,7 +99,8 @@ This is a real bug in the site (reported as BUG-03 in the manual testing part): 
 - **Hard vs soft asserts.**
   - Hard: cart badge count, and each product's name and price on every page. If one of these is wrong, the order itself is wrong, so the test stops there.
   - Soft: Item total, Tax, Total and the Complete message. These are checked, but the test continues so Finish and the Complete page are still tested. `assertAll()` is called at the end.
-- **Checkout data from the API.** `UserApi` picks a random user id from 1 to 10, calls `GET /users/{id}` with REST Assured, and returns the first name, last name and zip code.
+- **Login with parameters.** `login(userName, password)` takes the credentials as parameters, so each test can pass its own values (for example a locked-out user or a wrong password).
+- **Checkout data from the API.** `UserApi` picks a random user id from 1 to 10, calls `GET /users/{id}` with REST Assured, and returns the first name, last name and zip code. The chosen id is printed in the run output (`Checkout user id: 6`), so a failing run shows which user was used.
 - **Surefire 3.5.5.** Surefire 3.6 and newer can't run TestNG suite files (`testng.xml`), so the version is pinned.
 
 ## Assumptions
@@ -115,7 +116,5 @@ This is a real bug in the site (reported as BUG-03 in the manual testing part): 
 - **Network:** some networks block `jsonplaceholder.typicode.com` (the error is `java.net.SocketException: Connection reset` in `UserApi`). The browser can still open it, but Java can't. Running with a VPN fixes it (Cloudflare WARP worked).
 - The user API is called in `setUp()`, so every test needs access to JSONPlaceholder.
 - User 6 is "Mrs. Dennis Schulist", so "Mrs." becomes the First Name. The checkout still works.
-- The random user id is not printed, so a failing run can't be repeated with the exact same user.
 - Expected totals are fixed for these two products. Changing the products means updating those values.
 - Runs on Chrome only, with a visible browser (no headless or cross-browser option).
-- Credentials and the base URL are written in the code, not in a config file.
