@@ -119,7 +119,6 @@ This is a real bug in the site (reported as BUG-03 in the manual testing part): 
 
 - **Known failure:** the test fails because of BUG-03 until the site rounds the Item total.
 - **Network:** some networks block `jsonplaceholder.typicode.com` (the error is `java.net.SocketException: Connection reset` in `UserApi`). The browser can still open it, but Java can't. Running with a VPN fixes it (Cloudflare WARP worked).
-- The user API is called in `setUp()`, so every test needs access to JSONPlaceholder.
 - User 6 is "Mrs. Dennis Schulist", so "Mrs." becomes the First Name. The checkout still works.
 - Expected totals are fixed for these two products. Changing the products means updating those values.
 - Runs on Chrome only, with a visible browser (no headless or cross-browser option).
