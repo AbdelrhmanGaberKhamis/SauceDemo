@@ -19,6 +19,8 @@ Automated end-to-end test for the checkout flow of [saucedemo.com](https://www.s
 
 - [SauceDemo Test Ideas](https://docs.google.com/spreadsheets/d/1UyuK-fY8DUap0ysAtccbGNW7cnSCPOwtLUZcg6qeHbA/edit?usp=sharing)
 - [API Test Cases](https://docs.google.com/spreadsheets/d/162ggmekQSdyx49RYoxKrMp-RMF5APZtgVSwL4DbmyzU/edit?usp=sharing)
+- [Postman collection](postman/Khazna.postman_collection.json): Get Delivery History request (`GET {{baseUrl}}/shipments/track/{{trackingNumber}}`)
+- [Postman environment](postman/Bosta.postman_environment.json): sets `baseUrl`; fill in `trackingNumber` before running
 
 ## Tech stack
 

@@ -1,0 +1,48 @@
+{
+  "info": {
+    "_postman_id": "9ea9f56c-1843-49b2-a725-7f07517c8aea",
+    "name": "Khazna",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "37685988",
+    "_collection_link": "https://go.postman.co/collection/37685988-9ea9f56c-1843-49b2-a725-7f07517c8aea?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "{{baseUrl}}/shipments/track/{{trackingNumber}}",
+      "protocolProfileBehavior": {
+        "disabledSystemHeaders": {
+          "accept": true
+        }
+      },
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "X-Requested-By",
+            "value": "Landmark"
+          },
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/shipments/track/{{trackingNumber}}",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "shipments",
+            "track",
+            "{{trackingNumber}}"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
