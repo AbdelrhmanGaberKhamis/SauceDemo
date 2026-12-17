@@ -15,6 +15,11 @@ Automated end-to-end test for the checkout flow of [saucedemo.com](https://www.s
 7. On the Overview page, check each product's name and price, plus Item total, Tax and Total.
 8. Click Finish and check the "Thank you for your order!" message on the Complete page.
 
+## Test documentation
+
+- [SauceDemo Test Ideas](https://docs.google.com/spreadsheets/d/1UyuK-fY8DUap0ysAtccbGNW7cnSCPOwtLUZcg6qeHbA/edit?usp=sharing)
+- [API Test Cases](https://docs.google.com/spreadsheets/d/162ggmekQSdyx49RYoxKrMp-RMF5APZtgVSwL4DbmyzU/edit?usp=sharing)
+
 ## Tech stack
 
 | Tool | Version |
